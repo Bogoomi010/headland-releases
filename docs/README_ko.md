@@ -79,7 +79,7 @@ branch 하나가 섬 하나, commit 하나가 칸 하나이고, 섬 위에는 co
 ### 섬마다 자라는 마을
 
 <div align="center">
-<img src="assets/sea-town.png" width="880" alt="본섬을 확대한 모습: 집, 농지, 풍차, 시장, 분수, 감시탑이 있는 마을과 HEAD 칸의 등대" />
+<img src="assets/sea-town.png" width="880" alt="본섬을 확대한 모습: 집, 농지, 풍차, 시장, 분수가 있는 마을과 HEAD 칸의 등대" />
 </div>
 
 섬은 commit 이 쌓일수록 마을이 됩니다(v0.1.44부터).
@@ -153,14 +153,14 @@ v0.1.39부터 지도는 카툰 바다로 열립니다. 지도 오른쪽 위 단�
 - **해역.** 원격 branch 의 섬은 remote 마다 큰 해역(ORIGIN 처럼)에, 이름의 첫 마디가 같은 섬(feature/a, feature/b)은 작은 해역에 모여 놓입니다.
 - **다리와 merge 선.** 갈라져 나온 branch 는 점선 다리로 이어지고, merge 는 휜 선으로 그려집니다.
 - **push 안 한 것, 원격에만 있는 것이 바로 보임.** push 하지 않은 commit 은 점선 테두리의 빈 칸이고, 원격에만 있는 commit 의 섬은 흐립니다.
-- **지금 있는 곳.** 현재 branch 의 섬에는 굵은 보라 테두리가, HEAD 칸에는 보라 점과 고리가 있습니다.
+- **지금 있는 곳.** 현재 branch 의 섬에는 굵은 파란 테두리가, HEAD 칸에는 파란 점과 고리가 있습니다.
 - **움직이기.** 휠로 확대, 축소합니다. 가운데 버튼(휠)을 누른 채 끌어 옮기고, 빈 바다를 더블클릭하면 지도 전체가 보입니다.
 - **자세히 보기.** 칸에 마우스를 올리면 제목, 해시, 날짜, 작성자가 적힌 카드가 뜹니다. 칸을 누르면 먼저 그 섬(branch)이 골라져 그 섬의 기록이 열리고, 고른 섬의 칸을 누르면 그 commit 의 세부와 바뀐 파일이 열립니다. 다른 branch 의 섬을 더블클릭하면 그 branch 로 checkout 합니다.
 
 ### 섬을 끌어다 놓아 merge
 
 <div align="center">
-<img src="assets/merge.gif" width="880" alt="docs/onboarding 섬을 main 섬에 끌어다 놓아 merge 하는 모습" />
+<img src="assets/merge.gif" width="880" alt="docs/setup-guide 섬을 main 섬에 끌어다 놓아 merge 하는 모습" />
 </div>
 
 섬을 끌어 다른 로컬 branch 의 섬에 놓으면 merge 를 고르는 메뉴가 뜹니다(받는 branch 가 현재 branch 가 아니면 먼저 checkout). merge 창에서 `--no-ff`, `--squash` 를 고를 수 있습니다. 칸 하나에서 끌기 시작해 현재 branch 에 놓으면 그 commit 만 cherry-pick 할 수도 있습니다.
@@ -243,4 +243,4 @@ Windows 10 이상, 64비트, git 이 `PATH` 에 잡혀 있어야 합니다.
 
 v0.1.72 까지의 이름은 Bonsai 였습니다. Bonsai 를 쓰고 있었다면 저절로 Headland 로 업데이트되고 설정은 그대로입니다.
 
-<sub>화면과 녹화: Windows 11, 시연용 저장소. 카툰 바다와 화면 세 가지는 Bonsai v0.1.49(merge, fetch 장면은 v0.1.50), 나머지는 Bonsai v0.1.35.</sub>
+<sub>화면과 녹화: Windows 11, Headland v0.1.73 의 화면, 시연용 저장소.</sub>

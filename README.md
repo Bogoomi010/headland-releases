@@ -79,7 +79,7 @@ Ripples and clouds drift across the sea. The clouds float over the map, so they 
 ### A village on every island
 
 <div align="center">
-<img src="docs/assets/sea-town.png" width="880" alt="The main island up close: a village with houses, farmland, a windmill, a market, a fountain and a watchtower, and the lighthouse on HEAD" />
+<img src="docs/assets/sea-town.png" width="880" alt="The main island up close: a village with houses, farmland, a windmill, a market and a fountain, and the lighthouse on HEAD" />
 </div>
 
 An island turns into a village as its commits pile up (since v0.1.44).
@@ -153,14 +153,14 @@ Turning off **Merge lines** also removes the sailboats. Your choices are remembe
 - **Seas.** Islands of remote branches gather in one large sea per remote (such as ORIGIN). Islands whose names share a first part (feature/a, feature/b) gather in a smaller sea.
 - **Bridges and merge lines.** A branch that forked off is joined to its parent by a dotted bridge. Merges are drawn as curved lines.
 - **Unpushed and remote-only at a glance.** Commits you have not pushed are dashed, empty tiles. Islands with commits that only exist on the remote are pale.
-- **Where you are.** The current branch has a bold purple outline. HEAD is a purple dot with a ring.
+- **Where you are.** The current branch has a bold blue outline. HEAD is a blue dot with a ring.
 - **Move around.** Scroll to zoom. Hold the middle button (wheel) and drag to pan. Double-click the sea to see the whole map.
 - **Look closer.** Hover a tile for a card with the message, hash, date and author. Click a tile to select its island (branch) and open that island's history; click a tile of the selected island to open that commit's details and changed files. Double-click another branch's island to check it out.
 
 ### Drag a branch onto another to merge
 
 <div align="center">
-<img src="docs/assets/merge.gif" width="880" alt="Dragging the docs/onboarding island onto main and merging it" />
+<img src="docs/assets/merge.gif" width="880" alt="Dragging the docs/setup-guide island onto main and merging it" />
 </div>
 
 Pick up an island and drop it on another local branch. Headland offers to merge it (checking out the target first if it is not the current branch) and opens the merge dialog, where you can choose `--no-ff` or `--squash`. Drag from a single tile onto the current branch and you can cherry-pick just that commit.
@@ -243,4 +243,4 @@ In ⚙ Settings you can also pick a layout, **Simple** (default, history or map 
 
 Headland was called Bonsai up to v0.1.72. If you have Bonsai, it updates to Headland by itself and keeps your settings.
 
-<sub>Screenshots and recordings on Windows 11, with a demo repository. Cartoon sea and the three views: Bonsai v0.1.49 (merge and fetch scenes: v0.1.50). Others: Bonsai v0.1.35.</sub>
+<sub>Screenshots and recordings: the Headland v0.1.73 interface on Windows 11, with a demo repository.</sub>
