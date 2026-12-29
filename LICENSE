@@ -1,0 +1,81 @@
+Headland 사용권 계약 (English below)
+Copyright (c) 2026 Bogoomi010. All rights reserved.
+
+Headland 를 설치하거나 사용하면 아래 내용에 동의한 것으로 봅니다.
+
+1. 권리
+Headland 의 프로그램, 그림, 아이콘, 문서에 대한 저작권과 그 밖의 권리는 Bogoomi010 에게 있습니다. 이 계약은 사용을 허락할 뿐 권리를 넘기지 않습니다.
+
+2. 할 수 있는 것
+- 개인, 회사, 단체 누구나 무료로 설치하고 업무를 포함한 모든 용도로 사용할 수 있습니다.
+- 백업하거나 자기 조직 안에서 쓰기 위해 설치 파일을 그대로 복사할 수 있습니다.
+- 화면을 찍거나 녹화해 소개하고, 공식 배포 페이지를 링크할 수 있습니다.
+
+3. 미리 서면으로 허락받지 않으면 할 수 없는 것
+- 설치 파일이나 프로그램을 다른 곳에 올리거나 다시 배포하는 것
+- 판매하거나 빌려주거나, 다른 제품이나 서비스에 넣는 것
+- 고치거나, 고친 것을 배포하는 것
+- 디컴파일, 디스어셈블 등으로 역분석하는 것 (법이 허용하는 범위는 제외)
+- 그림이나 아이콘을 꺼내 다른 곳에 쓰는 것
+- Headland 의 이름이나 아이콘을 써서 공식 배포판이나 제휴 제품으로 오해하게 하는 것
+- 저작권 표시나 이 계약을 지우거나 바꾸는 것
+
+4. 오픈소스
+함께 들어 있는 오픈소스는 THIRD-PARTY-NOTICES.txt 에 적힌 각자의 라이선스를 따릅니다. 이 계약은 그 라이선스가 주는 권리를 제한하지 않습니다.
+
+5. GitHub
+공개 저장소에 올린 내용은 GitHub 이용약관이 정한 범위 안에서 보거나 fork 할 수 있습니다.
+
+6. 계약의 끝
+이 계약을 어기면 사용 허락이 바로 끝나며, 가지고 있는 사본을 모두 지워야 합니다.
+
+7. 보증과 책임
+Headland 는 있는 그대로 제공되며, 법이 허용하는 범위에서 어떤 보증도 하지 않습니다. Bogoomi010 은 고의나 중대한 과실이 있는 경우를 빼고, 사용하면서 생긴 손해(저장소나 데이터의 손실 포함)에 대해 법이 허용하는 범위에서 책임지지 않습니다.
+
+8. 준거법과 언어
+이 계약은 대한민국 법을 따릅니다. 한국어와 영어의 뜻이 다르면 한국어가 우선합니다.
+
+9. 문의
+https://github.com/Bogoomi010/headland-releases/issues
+
+------------------------------------------------------------
+
+Headland License Agreement
+Copyright (c) 2026 Bogoomi010. All rights reserved.
+
+By installing or using Headland you agree to the terms below.
+
+1. Ownership
+Bogoomi010 owns the copyright and all other rights in the Headland program, artwork, icons and documentation. This agreement lets you use Headland. It does not transfer any rights.
+
+2. You may
+- install and use Headland free of charge for any purpose, including at work, as a person, a company or an organization.
+- copy the unmodified installer for backup or for use within your own organization.
+- take and share screenshots and recordings, and link to the official download page.
+
+3. Without prior written permission, you may not
+- upload the installer or the program elsewhere, or redistribute it.
+- sell or rent it, or include it in another product or service.
+- modify it, or distribute a modified version.
+- decompile, disassemble or otherwise reverse engineer it, except where the law allows it.
+- extract the artwork or icons and use them elsewhere.
+- use the Headland name or icon in a way that suggests an official release or an affiliation.
+- remove or change the copyright notice or this agreement.
+
+4. Open source
+Open source components included in Headland are covered by their own licenses, listed in THIRD-PARTY-NOTICES.txt. Nothing in this agreement limits the rights those licenses give you.
+
+5. GitHub
+You may view and fork content in the public repository as far as the GitHub Terms of Service allow.
+
+6. Termination
+If you break this agreement, your permission to use Headland ends at once and you must delete every copy you have.
+
+7. No warranty, limited liability
+Headland is provided "as is", without warranty of any kind, as far as the law allows. Except in cases of intent or gross negligence, Bogoomi010 is not liable, as far as the law allows, for any damage arising from its use, including loss of repositories or data.
+
+8. Governing law and language
+This agreement is governed by the laws of the Republic of Korea. If the Korean and English texts differ, the Korean text prevails.
+
+9. Contact
+https://github.com/Bogoomi010/headland-releases/issues

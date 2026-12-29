@@ -230,4 +230,10 @@ In ⚙ Settings you can also pick a layout, **Simple** (default, history or map 
 
 Headland was called Bonsai up to v0.1.72. If you have Bonsai, it updates to Headland by itself and keeps your settings.
 
+## License
+
+Headland is free to use, at home and at work. It is not open source: without written permission you may not redistribute, modify, sell or reverse engineer it, or reuse its name, icon or artwork. Screenshots, recordings and links are welcome. The full terms are in [LICENSE](LICENSE).
+
+The open source components inside Headland keep their own licenses. They are listed in `THIRD-PARTY-NOTICES.txt` in the install folder.
+
 <sub>Screenshots and recordings: the Headland v0.1.73 to v0.1.77 interface on Windows 11, with a demo repository.</sub>
