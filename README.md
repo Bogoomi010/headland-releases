@@ -230,6 +230,10 @@ In ⚙ Settings you can also pick a layout, **Simple** (default, history or map 
 
 Headland used to be called Bonsai. If you still have Bonsai, uninstall it and install Headland. Settings do not carry over.
 
+## Supporting Headland
+
+Headland is free, with no paid version, and every feature is for everyone. If you'd like to say thanks, you can on [GitHub Sponsors](https://github.com/sponsors/Bogoomi010). It unlocks nothing, and not supporting is completely fine.
+
 ## License
 
 Headland is free and open source software under the GNU General Public License, version 3 only (`GPL-3.0-only`). Use it at home and at work. The source code is at [Bogoomi010/headland](https://github.com/Bogoomi010/headland), and the full terms are in [LICENSE](LICENSE). The license covers the code, not the name Headland or its logo: if you publish a modified version, give it its own name and logo ([TRADEMARK.md](https://github.com/Bogoomi010/headland/blob/main/TRADEMARK.md)).

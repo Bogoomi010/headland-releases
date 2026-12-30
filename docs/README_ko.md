@@ -230,6 +230,10 @@ Windows 10 이상, 64비트, git 이 `PATH` 에 잡혀 있어야 합니다.
 
 예전 이름은 Bonsai 였습니다. Bonsai 가 깔려 있다면 지우고 Headland 를 새로 설치하세요. 설정은 이어지지 않습니다.
 
+## 후원
+
+Headland 는 무료이고 유료판이 없으며, 모든 기능을 누구나 씁니다. 고마운 마음을 전하고 싶으시면 [GitHub Sponsors](https://github.com/sponsors/Bogoomi010) 에서 후원하실 수 있습니다. 후원해도 열리는 기능은 없고, 후원하지 않아도 괜찮습니다.
+
 ## 라이선스
 
 Headland 는 GNU General Public License 버전 3(`GPL-3.0-only`)으로 공개한 자유 소프트웨어입니다. 개인과 회사 모두 쓸 수 있습니다. 소스는 [Bogoomi010/headland](https://github.com/Bogoomi010/headland), 전체 내용은 [LICENSE](../LICENSE) 에 있습니다. 라이선스는 코드에만 적용되고 Headland 이름과 로고에는 적용되지 않습니다. 고친 버전을 배포할 때는 이름과 로고를 따로 정해 주세요([TRADEMARK.md](https://github.com/Bogoomi010/headland/blob/main/TRADEMARK.md)).
