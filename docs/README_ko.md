@@ -232,7 +232,7 @@ Windows 10 이상, 64비트, git 이 `PATH` 에 잡혀 있어야 합니다.
 
 ## 라이선스
 
-개인과 회사 모두 무료로 쓸 수 있습니다. 오픈소스는 아니므로 미리 서면으로 허락받지 않고 재배포, 수정, 판매, 역분석을 하거나 이름, 아이콘, 그림을 가져다 쓸 수 없습니다. 화면을 찍거나 녹화해 소개하고 링크하는 것은 자유입니다. 전체 내용은 [LICENSE](../LICENSE) 에 있습니다.
+Headland 는 GNU General Public License 버전 3(`GPL-3.0-only`)으로 공개한 자유 소프트웨어입니다. 개인과 회사 모두 쓸 수 있습니다. 소스는 [Bogoomi010/headland](https://github.com/Bogoomi010/headland), 전체 내용은 [LICENSE](../LICENSE) 에 있습니다. 라이선스는 코드에만 적용되고 Headland 이름과 로고에는 적용되지 않습니다. 고친 버전을 배포할 때는 이름과 로고를 따로 정해 주세요([TRADEMARK.md](https://github.com/Bogoomi010/headland/blob/main/TRADEMARK.md)).
 
 함께 들어 있는 오픈소스는 각자의 라이선스를 따릅니다. 목록은 설치 폴더의 `THIRD-PARTY-NOTICES.txt` 에 있습니다.
 

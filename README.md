@@ -232,7 +232,7 @@ Headland used to be called Bonsai. If you still have Bonsai, uninstall it and in
 
 ## License
 
-Headland is free to use, at home and at work. It is not open source: without written permission you may not redistribute, modify, sell or reverse engineer it, or reuse its name, icon or artwork. Screenshots, recordings and links are welcome. The full terms are in [LICENSE](LICENSE).
+Headland is free and open source software under the GNU General Public License, version 3 only (`GPL-3.0-only`). Use it at home and at work. The source code is at [Bogoomi010/headland](https://github.com/Bogoomi010/headland), and the full terms are in [LICENSE](LICENSE). The license covers the code, not the name Headland or its logo: if you publish a modified version, give it its own name and logo ([TRADEMARK.md](https://github.com/Bogoomi010/headland/blob/main/TRADEMARK.md)).
 
 The open source components inside Headland keep their own licenses. They are listed in `THIRD-PARTY-NOTICES.txt` in the install folder.
 
