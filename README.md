@@ -41,6 +41,7 @@ Headland is a git client for Windows. Every branch is an island and every commit
 - Scroll to zoom, drag with the middle button to pan, hover a tile to see its commit.
 - Drag an island onto another branch to merge it. Double-click an island to check it out.
 - Right-click for checkout, merge, rebase, tag, revert, cherry-pick and more.
+- `Ctrl+F` finds commits by message, author, hash, file or code, on the map as well as in the classic history.
 
 ## Three ways to look
 

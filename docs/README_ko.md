@@ -41,6 +41,7 @@ Headland 는 Windows 용 git 클라이언트입니다. branch 하나가 섬 하�
 - 휠로 확대, 가운데 버튼으로 끌어 옮기기, 칸에 마우스를 올리면 그 commit 이 보입니다.
 - 섬을 다른 branch 의 섬에 끌어다 놓으면 merge, 섬을 더블클릭하면 checkout 합니다.
 - 우클릭으로 checkout, merge, rebase, tag, revert, cherry-pick 등을 합니다.
+- `Ctrl+F` 로 메시지, 작성자, 해시, 파일, 코드로 commit 을 찾습니다. 섬 지도와 기존 히스토리 모두 됩니다.
 
 ## 화면 세 가지
 
