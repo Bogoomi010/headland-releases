@@ -50,7 +50,7 @@ Pick the one you like: turn **Island map** on or off in ⚙ Settings. Both share
 <img src="docs/assets/isle-normal.png" width="880" alt="The Normal layout with the island map on: toolbar, branch list and buttons in the island theme" />
 </div>
 
-With the island map on, the whole app takes the island theme: menus, buttons and dialogs too (since v0.1.49, in both the Simple and the Normal layout). Turn the island map off and the app looks as it did before.
+With the island map on, the whole app takes the island theme: menus, buttons and dialogs too (in both the Simple and the Normal layout). Turn the island map off and the app looks as it did before.
 
 ## Island map
 
@@ -93,7 +93,7 @@ Ripples and clouds drift across the sea. The clouds float over the map, so they 
 <img src="docs/assets/sea-town.png" width="880" alt="The main island up close: a village with houses, farmland, a windmill, a market and a fountain, and the lighthouse on HEAD" />
 </div>
 
-An island turns into a village as its commits pile up (since v0.1.44).
+An island turns into a village as its commits pile up.
 
 - **Houses.** Everyone who made a commit on the branch gets a house. The more commits they made on that island, the bigger it is: a tent, a small house, then a large house. The roof color comes from the author's name.
 - **Buildings.** An island gets a well at 10 commits, a lumber mill at 25, and a windmill, a market and a church at 60. Fields gather into farmland. Larger islands add a blacksmith, a town hall, a fountain and a library one by one, then a castle at 1000 commits and a cathedral at 1500.
@@ -117,13 +117,13 @@ The village is not random. It is worked out from the commit history, so the same
 <img src="docs/assets/sea-merge.gif" width="800" alt="A merge: a cargo ship loaded with containers stops off the receiving island, the containers fly onto the new tile, then confetti and a flag pop up" />
 </div>
 
-**Merge.** A cargo ship loaded with containers crosses from the merged branch and stops just off the receiving island. When the new tile rises, the containers fly onto it one by one, then confetti and a flag in the color of the merged island pop up (since v0.1.42). On **push**, a cargo ship leaves your current island for the origin.
+**Merge.** A cargo ship loaded with containers crosses from the merged branch and stops just off the receiving island. When the new tile rises, the containers fly onto it one by one, then confetti and a flag in the color of the merged island pop up. On **push**, a cargo ship leaves your current island for the origin.
 
 <div align="center">
 <img src="docs/assets/sea-fetch.gif" width="880" alt="A fetch: the lighthouse lights up the remote side and a mail plane drops the fetched commits onto their new tiles" />
 </div>
 
-**Fetch, pull.** The lighthouse lights up the remote side, and a mail plane drops the commits it brought where their new tiles go, then heads back toward the origin (since v0.1.49).
+**Fetch, pull.** The lighthouse lights up the remote side, and a mail plane drops the commits it brought where their new tiles go, then heads back toward the origin.
 
 ### Drag a branch onto another to merge
 
@@ -228,7 +228,7 @@ The installer is not code signed yet. If SmartScreen stops it, choose **More inf
 
 In ⚙ Settings you can also pick a layout, **Simple** (default, history or map only) or **Normal** (toolbar and branch map), and dark mode. Turn off **Motion** to stop the opening and closing effects and all motion on the island map, or turn on **Power saving mode** to stop them only while you work in other windows (they always stop while the window is minimized). The app speaks English, 한국어, 日本語 and 中文.
 
-Headland was called Bonsai up to v0.1.72. If you have Bonsai, it updates to Headland by itself and keeps your settings.
+Headland used to be called Bonsai. If you still have Bonsai, uninstall it and install Headland. Settings do not carry over.
 
 ## License
 
@@ -236,4 +236,4 @@ Headland is free to use, at home and at work. It is not open source: without wri
 
 The open source components inside Headland keep their own licenses. They are listed in `THIRD-PARTY-NOTICES.txt` in the install folder.
 
-<sub>Screenshots and recordings: the Headland v0.1.73 to v0.1.77 interface on Windows 11, with a demo repository.</sub>
+<sub>Screenshots and recordings: an earlier Headland interface on Windows 11, with a demo repository.</sub>
